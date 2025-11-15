@@ -1,0 +1,6 @@
+== My Technical Skills ==
+Python
+Azure
+APIs
+== My Soft Skills ==
+Workshop Delivery
